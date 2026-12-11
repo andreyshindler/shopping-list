@@ -77,6 +77,7 @@ from app.pricing import normalize_name
         ("שניצל", "Meat & Fish"),  # plain schnitzel is unaffected
         ("ברוקולי", "Vegetables"),  # plain broccoli is unaffected
         ("לבאנה", "Dairy & Eggs"),
+        ("בולגרית", "Dairy & Eggs"),
         ("flux capacitor", "Other"),
     ],
 )
